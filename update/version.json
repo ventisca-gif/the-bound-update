@@ -1,0 +1,21 @@
+{
+ "build": 442,
+ "ver": "8.20",
+ "date": "2026-12-24",
+ "file": "thebound.html",
+ "size": 94059020,
+ "sha256": "003087b9e736ff76a8830d4bb8fb58f7d8b12f9e8c80bc1646b089025335bc9b",
+ "minApk": 24,
+ "gz": "thebound.html.gz",
+ "gzSize": 64316648,
+ "gzSha256": "b87779602377b206c8a541231b347c78c457d93a870a815f31a5389e5207d135",
+ "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
+ "notes": {
+  "es": [
+   "🔄 El actualizador busca las versiones nuevas en un sitio nuevo. No tienes que hacer nada: las próximas actualizaciones te llegarán igual que siempre."
+  ],
+  "en": [
+   "🔄 The updater now looks for new versions in a new place. You don't need to do anything: future updates will arrive as always."
+  ]
+ }
+}
